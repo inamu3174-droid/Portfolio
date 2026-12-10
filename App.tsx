@@ -114,7 +114,7 @@ function PortfolioHome() {
             </h1>
             <div className="mt-10 flex max-w-2xl flex-col gap-7 md:flex-row md:items-end md:justify-between">
               <p className="max-w-xl text-lg leading-8 text-zinc-400 md:text-xl">
-                Developer, designer & builder creating modern websites, e-commerce experiences and interactive digital products.
+                I'm Inam Ul Haq, a web developer and designer from Kashmir, India, creating modern websites, e-commerce experiences and interactive digital products.
               </p>
               <button
                 onClick={() => scrollTo("work")}
@@ -277,6 +277,16 @@ function PortfolioHome() {
                 className="flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm transition hover:bg-white hover:text-black"
               >
                 <Github size={16} /> GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/in/inam-ul-haq-13b1a33a0/"
+                target="_blank"
+                rel="noreferrer"
+                onMouseEnter={hover}
+                onClick={click}
+                className="flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm transition hover:bg-white hover:text-black"
+              >
+                LinkedIn <ArrowUpRight size={16} />
               </a>
             </div>
           </div>
